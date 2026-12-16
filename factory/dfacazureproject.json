@@ -1,0 +1,16 @@
+{
+	"name": "dfacazureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ad229ada-ab95-4e91-9027-e4b33f6075d0",
+		"tenantId": "6481fd36-7249-4bb5-a478-d7edd6e8e096"
+	}
+}
