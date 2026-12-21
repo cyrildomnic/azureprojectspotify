@@ -114,7 +114,7 @@
 								"type": "Expression"
 							},
 							"file": {
-								"value": "@{pipeline().parameters.table}_cdc",
+								"value": "cdc.json",
 								"type": "Expression"
 							}
 						}
